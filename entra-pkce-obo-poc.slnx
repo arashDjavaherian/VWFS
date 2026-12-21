@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Poc.Client/Poc.Client.csproj" />
+    <Project Path="src/Poc.DownstreamApi/Poc.DownstreamApi.csproj" />
+    <Project Path="src/Poc.MiddleApi/Poc.MiddleApi.csproj" />
+  </Folder>
+</Solution>
