@@ -1,0 +1,190 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "Poc.Client/1.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "11.0.1",
+          "Microsoft.Extensions.Configuration.Json": "11.0.1",
+          "Microsoft.Identity.Client": "4.94.0"
+        },
+        "runtime": {
+          "Poc.Client.dll": {}
+        }
+      },
+      "Microsoft.Bcl.Cryptography/10.0.16": {
+        "runtime": {
+          "lib/net10.0/Microsoft.Bcl.Cryptography.dll": {
+            "assemblyVersion": "10.0.0.16",
+            "fileVersion": "10.0.1626.57010",
+            "localPath": "Microsoft.Bcl.Cryptography.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.Binder.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.FileExtensions/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.FileProviders.Physical": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.FileExtensions.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.FileExtensions.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Json/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "11.0.1",
+          "Microsoft.Extensions.Configuration.FileExtensions": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.Configuration.Json.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.Configuration.Json.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Physical/11.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.FileSystemGlobbing": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileProviders.Physical.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.FileProviders.Physical.dll"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileSystemGlobbing/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.126.57004",
+            "localPath": "Microsoft.Extensions.FileSystemGlobbing.dll"
+          }
+        }
+      },
+      "Microsoft.Identity.Client/4.94.0": {
+        "dependencies": {
+          "Microsoft.Bcl.Cryptography": "10.0.16",
+          "Microsoft.IdentityModel.Abstractions": "8.14.0"
+        },
+        "runtime": {
+          "lib/net10.0/Microsoft.Identity.Client.dll": {
+            "assemblyVersion": "4.94.0.0",
+            "fileVersion": "4.94.0.0",
+            "localPath": "Microsoft.Identity.Client.dll"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Abstractions/8.14.0": {
+        "runtime": {
+          "lib/net9.0/Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "8.14.0.0",
+            "fileVersion": "8.14.0.60815",
+            "localPath": "Microsoft.IdentityModel.Abstractions.dll"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Poc.Client/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.Bcl.Cryptography/10.0.16": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RwBTKBhOWE9vu8iX9RQPoEooRSaBwGdQMK+fRRjzan21cmjstnitC5d31xmxzdtXnpxXSFVhw1GZFOIo7NTHkA==",
+      "path": "microsoft.bcl.cryptography/10.0.16",
+      "hashPath": "microsoft.bcl.cryptography.10.0.16.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/VjBdcu01co8cRUu3MUcuqMSSXQzE03eP1r4awWVvMnuF9e8JLcEz+80NowgNtYXH4tkXM8Iqsa4onUueQq/DA==",
+      "path": "microsoft.extensions.configuration/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H3EzAXLouOgHWykxMOhZso9g4+VR1nn/Wut0xzNerVdNDtaypiIFw6lCV+mChstHLv09LMvrtAV93VRRj2HPSw==",
+      "path": "microsoft.extensions.configuration.binder/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.binder.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.FileExtensions/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ek73qRRfVnYNfYPc0suYuVA1QgsrRfBeHREMuwauDPwmtqU7NMtd0UoA4UwTBAhuJpn9E+vX/xVY3dOlMGpX3A==",
+      "path": "microsoft.extensions.configuration.fileextensions/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.fileextensions.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Json/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-H2sXdCb1BcdtX1Zj5IlgQ89m9UJQOBOBny/1tT2EULNkUSCqzO/ZUMpApvMmF+j5GLDkc4KNH0s15ryGrfg0TA==",
+      "path": "microsoft.extensions.configuration.json/11.0.1",
+      "hashPath": "microsoft.extensions.configuration.json.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Physical/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MOzDh4okptxwQ7V9551qO7FCaAE0onapFxgmceS90Tv0vfTWrBsQGJhc2/1VI7JSR3RXNt5uwDypr4lEMmaj8A==",
+      "path": "microsoft.extensions.fileproviders.physical/11.0.1",
+      "hashPath": "microsoft.extensions.fileproviders.physical.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileSystemGlobbing/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7PcrseiFGDHt8LAGL1gq8CcGvHH/64/UByj8chrbg1UpI11nIg1vxG03UgbWtMZRA36OPbHd1tft/YaN5CXbWg==",
+      "path": "microsoft.extensions.filesystemglobbing/11.0.1",
+      "hashPath": "microsoft.extensions.filesystemglobbing.11.0.1.nupkg.sha512"
+    },
+    "Microsoft.Identity.Client/4.94.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-o3+yOmUZ+cIN40eUiOntyJHR0ZWRYCXOfnHJ2pgLKLPpZ97Ih4PcH1KzM8TZpE+Nx+//zQC70zatM3LLNYbrjA==",
+      "path": "microsoft.identity.client/4.94.0",
+      "hashPath": "microsoft.identity.client.4.94.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Abstractions/8.14.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iwbCpSjD3ehfTwBhtSNEtKPK0ICun6ov7Ibx6ISNA9bfwIyzI2Siwyi9eJFCJBwxowK9xcA1mj+jBWiigeqgcQ==",
+      "path": "microsoft.identitymodel.abstractions/8.14.0",
+      "hashPath": "microsoft.identitymodel.abstractions.8.14.0.nupkg.sha512"
+    }
+  }
+}
