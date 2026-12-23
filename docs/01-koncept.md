@@ -85,7 +85,7 @@ Ett API behöver båda kontrollerna:
 
 Effektiv behörighet = **skärningen** av vad klienten fått (scope) och vad användaren får (roll).
 
-> App roles kan också tilldelas *applikationer* (allowed member type "Applications"). De används vid **client credentials** (app-only), och då finns `roles` men inget `scp`. Det tas upp i lektion 10.
+> App roles kan också tilldelas *applikationer* (allowed member type "Applications"). De används vid **client credentials** (app-only), och då finns `roles` men inget `scp`. Det tas upp i lektion 12.
 
 ## 1.6 On-Behalf-Of (OBO)
 
