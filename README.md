@@ -4,6 +4,8 @@ En lärguide och en referensimplementation som visar hela kedjan:
 
 **Konsolklient** (MSAL.NET, Auth Code + PKCE) → **Middle API** (scope och app roles) → **On-Behalf-Of** → **Downstream API** (scope och app roles)
 
+och därefter Azure-resurssäkerhet: **Middle API** → **managed identity** → **Cosmos DB** (data plane-roller, inga nycklar), med båda API:erna i Azure App Service.
+
 ## Lektioner
 
 | # | Lektion | Typ |
@@ -18,15 +20,18 @@ En lärguide och en referensimplementation som visar hela kedjan:
 | 7 | [Bygg konsolklienten](docs/07-console-client.md) | Kod |
 | 8 | [Tilldela roller och testa hela kedjan](docs/08-tilldela-roller-och-testa.md) | Portal och test |
 | 9 | [Felsökning](docs/09-felsokning.md) | Referens |
-| 10 | [Produktion, fördjupning och städning](docs/10-produktion-och-fordjupning.md) | Läs |
+| 10 | [Azure-resurser: managed identity, Cosmos DB och App Service](docs/10-azure-resurser.md) | Portal eller Bicep |
+| 11 | [Middle API mot Cosmos DB med managed identity](docs/11-middle-api-cosmos.md) | Kod, driftsättning och test |
+| 12 | [Produktion, fördjupning och städning](docs/12-produktion-och-fordjupning.md) | Läs |
 
 ## Referenskod
 
 | Projekt | Port | Beskrivning |
 |---|---|---|
 | [src/Poc.Client](src/Poc.Client) | – | Konsolapp med meny. Inloggning, visning av claims och anrop av endpoints. |
-| [src/Poc.MiddleApi](src/Poc.MiddleApi) | 5101 | `/api/whoami`, `/api/reader`, `/api/writer`, `/api/downstream`, `/api/downstream-write` |
+| [src/Poc.MiddleApi](src/Poc.MiddleApi) | 5101 | `/api/whoami`, `/api/reader`, `/api/writer`, `/api/downstream`, `/api/downstream-write`, `GET`/`POST /api/notes` (Cosmos DB) |
 | [src/Poc.DownstreamApi](src/Poc.DownstreamApi) | 5102 | `GET`/`POST /api/data` |
+| [infra/](infra) | – | Bicep för lektion 10: managed identity, Cosmos DB, data plane-roller och App Service |
 
 ## Snabbstart (om du redan gjort app registrations enligt lektion 2, 4, 6 och 8)
 
@@ -44,6 +49,6 @@ En lärguide och en referensimplementation som visar hela kedjan:
    dotnet run --project src\Poc.MiddleApi
    dotnet run --project src\Poc.Client
    ```
-4. Välj **1** i klienten för att logga in och testa sedan **2–8**.
+4. Välj **1** i klienten för att logga in och testa sedan **2–8**. Val **10–11** (`/api/notes`) kräver Cosmos DB från lektion 10 och `Cosmos:Endpoint` i Middle API:s `appsettings.json`.
 
-> Lokalt används http för enkelhetens skull. I produktion är https ett krav, se lektion 10.
+> Lokalt används http för enkelhetens skull. I produktion är https ett krav, se lektion 12.

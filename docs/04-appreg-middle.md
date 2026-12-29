@@ -23,7 +23,7 @@ Skriv upp **Middle API client ID** på anteckningsbladet.
 3. **Kopiera Value direkt.** Det visas bara en gång. (*Secret ID* är inte hemligheten.)
 4. Spara det **inte** i en fil i repot. I lektion 5 lägger du det i `dotnet user-secrets`.
 
-> I produktion föredras **certifikat** eller **managed identity / federated identity credential** framför secrets, se lektion 10.
+> I produktion föredras **certifikat** eller **managed identity / federated identity credential** framför secrets. Managed identity som federated credential bygger du i lektion 11, se även lektion 12.
 
 ### 4.3 API permission till Downstream (det som gör OBO möjligt)
 1. **API permissions → + Add a permission → My APIs** (eller *APIs my organization uses*) → `poc-downstream-api`

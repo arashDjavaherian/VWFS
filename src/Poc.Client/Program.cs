@@ -1,4 +1,5 @@
 using System.Net.Http.Headers;
+using System.Net.Http.Json;
 using System.Text;
 using System.Text.Json;
 using Microsoft.Extensions.Configuration;
@@ -41,6 +42,8 @@ while (true)
     Console.WriteLine("7) POST /api/downstream-write (OBO -> Downstream.Writer)");
     Console.WriteLine("8) Anropa utan token         (förvänta 401)");
     Console.WriteLine("9) Logga ut (rensa token cache)");
+    Console.WriteLine("10) GET  /api/notes          (Middle.Reader, Cosmos via managed identity)");
+    Console.WriteLine("11) POST /api/notes          (Middle.Writer, Cosmos via managed identity)");
     Console.WriteLine("0) Avsluta");
     Console.Write("> ");
 
@@ -60,6 +63,11 @@ while (true)
             case "9":
                 foreach (var acc in await pca.GetAccountsAsync()) await pca.RemoveAsync(acc);
                 Console.WriteLine("Utloggad lokalt (token cache rensad).");
+                break;
+            case "10": await CallAsync(HttpMethod.Get, "api/notes"); break;
+            case "11":
+                Console.Write("Text: ");
+                await CallAsync(HttpMethod.Post, "api/notes", body: new { text = Console.ReadLine() });
                 break;
             case "0": return;
         }
@@ -100,19 +108,21 @@ async Task<string> GetTokenAsync(bool forceInteractive = false)
     return result.AccessToken;
 }
 
-async Task CallAsync(HttpMethod method, string path, bool withToken = true)
+async Task CallAsync(HttpMethod method, string path, bool withToken = true, object? body = null)
 {
     using var request = new HttpRequestMessage(method, path);
+    if (body is not null)
+        request.Content = JsonContent.Create(body);
     if (withToken)
         request.Headers.Authorization = new AuthenticationHeaderValue("Bearer", await GetTokenAsync());
 
     using var response = await http.SendAsync(request);
-    var body = await response.Content.ReadAsStringAsync();
+    var responseBody = await response.Content.ReadAsStringAsync();
 
     Console.WriteLine($"{(int)response.StatusCode} {response.StatusCode}");
     if (response.Headers.WwwAuthenticate.Count > 0)
         Console.WriteLine($"WWW-Authenticate: {response.Headers.WwwAuthenticate}");
-    Console.WriteLine(Pretty(body));
+    Console.WriteLine(Pretty(responseBody));
 }
 
 static void PrintClaims(string jwt)
